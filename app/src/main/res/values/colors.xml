@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Blue -->
+    <color name="primary">#1565C0</color>
+    <color name="primary_dark">#003c8f</color>
+    <color name="primary_light">#4f83cc</color>
+
+    <!-- Secondary Orange -->
+    <color name="secondary">#F57C00</color>
+    <color name="secondary_light">#FFAD42</color>
+
+    <!-- Background & Surface -->
+    <color name="background">#F4F6F9</color>
+    <color name="surface">#FFFFFF</color>
+
+    <!-- Status -->
+    <color name="color_lost">#E53935</color>
+    <color name="color_found">#43A047</color>
+    <color name="color_resolved">#9E9E9E</color>
+
+    <!-- Text -->
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="divider">#E0E0E0</color>
+
+    <!-- Basic -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+</resources>

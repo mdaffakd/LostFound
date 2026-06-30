@@ -1,0 +1,57 @@
+<resources>
+    <string name="app_name">LostFound Campus</string>
+    <string name="login">Masuk</string>
+    <string name="register">Daftar</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="full_name">Nama Lengkap</string>
+    <string name="npm">NPM / NIM</string>
+    <string name="phone">No. WhatsApp</string>
+    <string name="faculty">Fakultas / Jurusan</string>
+    <string name="item_name">Nama Barang</string>
+    <string name="description">Deskripsi</string>
+    <string name="location">Lokasi Terakhir / Ditemukan</string>
+    <string name="report_type">Jenis Laporan</string>
+    <string name="category">Kategori</string>
+    <string name="submit">Kirim Laporan</string>
+    <string name="contact_reporter">Hubungi via WhatsApp</string>
+    <string name="no_reports">Belum ada laporan</string>
+    <string name="nav_home">Beranda</string>
+    <string name="nav_add">Lapor</string>
+    <string name="nav_profile">Profil</string>
+    <string name="logout">Keluar</string>
+    <string name="status_open">Aktif</string>
+    <string name="status_resolved">Selesai</string>
+    <string name="add_report_title">Buat Laporan Baru</string>
+    <string name="label_report_type">Jenis Laporan</string>
+    <string name="btn_lost">Saya Kehilangan</string>
+    <string name="btn_found">Saya Menemukan</string>
+    <string name="label_photo">Foto Barang (Opsional)</string>
+    <string name="photo_icon">📷</string>
+    <string name="tap_to_pick">Tap untuk pilih foto</string>
+
+    <string-array name="categories">
+        <item>Pilih Kategori</item>
+        <item>Dompet / Kartu</item>
+        <item>Handphone</item>
+        <item>Laptop / Tablet</item>
+        <item>Tas / Ransel</item>
+        <item>Kunci</item>
+        <item>Buku / ATK</item>
+        <item>Pakaian</item>
+        <item>Aksesoris</item>
+        <item>Lainnya</item>
+    </string-array>
+
+    <string-array name="faculties">
+        <item>Pilih Fakultas</item>
+        <item>Teknik</item>
+        <item>Ekonomi &amp; Bisnis</item>
+        <item>Hukum</item>
+        <item>FISIP</item>
+        <item>Kedokteran</item>
+        <item>MIPA</item>
+        <item>Pertanian</item>
+        <item>Lainnya</item>
+    </string-array>
+</resources>
