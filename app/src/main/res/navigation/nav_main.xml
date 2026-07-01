@@ -39,6 +39,15 @@
             app:exitAnim="@anim/slide_out_left"
             app:popEnterAnim="@anim/slide_in_left"
             app:popExitAnim="@anim/slide_out_right" />
+
+        <!-- TAMBAHAN: action ke halaman Admin -->
+        <action
+            android:id="@+id/action_profile_to_admin"
+            app:destination="@id/adminFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right" />
     </fragment>
 
     <fragment
@@ -51,5 +60,12 @@
             android:name="reportId"
             app:argType="string" />
     </fragment>
+
+    <!-- TAMBAHAN: destinasi AdminFragment -->
+    <fragment
+        android:id="@+id/adminFragment"
+        android:name="com.example.lostfound.campus.ui.admin.AdminFragment"
+        android:label="Panel Admin"
+        tools:layout="@layout/fragment_admin" />
 
 </navigation>

@@ -7,5 +7,6 @@ data class User(
     val npm: String = "",
     val phone: String = "",
     val faculty: String = "",
-    val photoUrl: String = ""
+    val photoUrl: String = "",
+    val role: String = "user"
 )

@@ -65,10 +65,19 @@ class DetailFragment : Fragment() {
                 .placeholder(R.drawable.ic_image_placeholder)
                 .centerCrop()
                 .into(binding.ivDetailImage)
+
+            // klik gambar untuk lihat ukuran penuh
+            binding.ivDetailImage.setOnClickListener {
+                ImageViewerDialogFragment.newInstance(report.imageUrl)
+                    .show(childFragmentManager, "image_viewer")
+            }
+        } else {
+            // Jika tidak ada foto, klik tidak melakukan apa-apa
+            binding.ivDetailImage.setOnClickListener(null)
         }
 
         // Type
-        binding.tvDetailType.text = if (report.type == "LOST") "🔴 HILANG" else "🟢 DITEMUKAN"
+        binding.tvDetailType.text = if (report.type == "LOST") "HILANG" else "DITEMUKAN"
         binding.tvDetailType.setBackgroundColor(
             if (report.type == "LOST")
                 ContextCompat.getColor(requireContext(), R.color.color_lost)
@@ -77,7 +86,7 @@ class DetailFragment : Fragment() {
         )
 
         // Status
-        binding.tvDetailStatus.text = if (report.status == "RESOLVED") "✓ Selesai" else "● Aktif"
+        binding.tvDetailStatus.text = if (report.status == "RESOLVED") "Selesai" else "Aktif"
         binding.tvDetailStatus.setBackgroundColor(
             if (report.status == "RESOLVED")
                 ContextCompat.getColor(requireContext(), R.color.color_resolved)
@@ -86,7 +95,7 @@ class DetailFragment : Fragment() {
         )
 
         binding.tvDetailItemName.text = report.itemName
-        binding.tvDetailCategory.text = "📦 ${report.category}"
+        binding.tvDetailCategory.text = report.category
         binding.tvDetailLocation.text = report.location
         binding.tvDetailDescription.text = report.description
         binding.tvDetailReporter.text = report.userName
@@ -118,10 +127,13 @@ class DetailFragment : Fragment() {
         AlertDialog.Builder(requireContext())
             .setTitle("Tandai Selesai?")
             .setMessage("Konfirmasi bahwa barang ini sudah berhasil ditemukan atau dikembalikan. Status tidak bisa diubah kembali.")
-            .setPositiveButton("Ya, Selesai") { _, _ ->
+            .setPositiveButton("Ya, Selesai") { dialog: DialogInterface, _: Int ->
+                dialog.dismiss()
                 markAsResolved(reportId)
             }
-            .setNegativeButton("Batal", null)
+            .setNegativeButton("Batal") { dialog: DialogInterface, _: Int ->
+                dialog.dismiss()
+            }
             .show()
     }
 

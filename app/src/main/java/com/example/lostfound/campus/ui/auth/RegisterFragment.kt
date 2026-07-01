@@ -77,7 +77,8 @@ class RegisterFragment : Fragment() {
                     email = email,
                     npm = npm,
                     phone = phone,
-                    faculty = selectedFaculty
+                    faculty = selectedFaculty,
+                    role     = "user"
                 )
 
                 db.collection("users").document(uid).set(user)
