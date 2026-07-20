@@ -236,6 +236,6 @@ class AddReportFragment : Fragment() {
     }
 
     companion object {
-        private const val IMGBB_API_KEY = "ece05e11b14829c78e939559a6084f23"
+        private const val IMGBB_API_KEY = "Isi dengan API imgbb kamu"
     }
 }
